@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Podcast Episode Script Generator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🎙️ Podcast Episode Script Generator</h1>
+            <p>Create engaging podcast content with AI assistance</p>
+        </header>
+
+        <main class="main-content">
+            <div class="input-section">
+                <h2>Episode Details</h2>
+                <div class="form-group">
+                    <label for="episodeTitle">Episode Title</label>
+                    <input type="text" id="episodeTitle" placeholder="Enter your episode title">
+                </div>
+                
+                <div class="form-group">
+                    <label for="episodeTopic">Main Topic</label>
+                    <textarea id="episodeTopic" placeholder="Describe the main topic or theme of your episode"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="episodeLength">Target Length (minutes)</label>
+                    <select id="episodeLength">
+                        <option value="15">15 minutes</option>
+                        <option value="30" selected>30 minutes</option>
+                        <option value="45">45 minutes</option>
+                        <option value="60">60 minutes</option>
+                        <option value="90">90 minutes</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="podcastStyle">Podcast Style</label>
+                    <select id="podcastStyle">
+                        <option value="conversational">Conversational/Interview</option>
+                        <option value="educational">Educational/How-to</option>
+                        <option value="storytelling">Storytelling/Narrative</option>
+                        <option value="news">News/Analysis</option>
+                        <option value="comedy">Comedy/Entertainment</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="targetAudience">Target Audience</label>
+                    <input type="text" id="targetAudience" placeholder="e.g., Entrepreneurs, Tech enthusiasts, Students">
+                </div>
+                
+                <div class="form-group">
+                    <label for="keyPoints">Key Points to Cover</label>
+                    <textarea id="keyPoints" placeholder="List the main points or questions you want to address"></textarea>
+                </div>
+                
+                <button id="generateScript" class="generate-btn">Generate Script</button>
+            </div>
+
+            <div class="output-section">
+                <h2>Generated Script</h2>
+                <div class="script-controls">
+                    <button id="copyScript" class="control-btn">📋 Copy</button>
+                    <button id="downloadScript" class="control-btn">💾 Download</button>
+                    <button id="clearScript" class="control-btn">🗑️ Clear</button>
+                </div>
+                <div id="scriptOutput" class="script-output">
+                    <div class="placeholder">
+                        <p>Your generated script will appear here...</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <div class="features-section">
+            <h2>Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>🎯 Structured Content</h3>
+                    <p>Generate well-organized scripts with clear sections and flow</p>
+                </div>
+                <div class="feature-card">
+                    <h3>⏱️ Time Management</h3>
+                    <p>Scripts tailored to your target episode length</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🎨 Style Adaptation</h3>
+                    <p>Content adapted to your chosen podcast style</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📝 Professional Format</h3>
+                    <p>Ready-to-use scripts with proper formatting</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
